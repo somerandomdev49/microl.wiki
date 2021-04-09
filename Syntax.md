@@ -1,8 +1,11 @@
 ### microl syntax
 Everything is an expression in microl!
 
-* `let` → name `=` expr
-* `do` → expressions `end`
-* `if` → cond `then` body [ `else` otherwise ]
-* *TODO!*
+* definition → `let` *name* `=` *expr*
+* sequence → `do` *expr* `end`
+* if → `if` *cond* `then` *body* [ `else` *otherwise* ]
+* while → `while` *cond* *body*
+* break → `break` *ε*
+* function → `function` `(` *arg* { `,` *arg* } `)` 
+* assignment → *name* `=` value
 
